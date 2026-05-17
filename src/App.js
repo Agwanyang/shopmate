@@ -1,5 +1,6 @@
 import { AllRoutes } from "./routes/AllRoutes";
 import { Header } from "./components";
+import  Footer from "./components/Footer";
 import './App.css';
 
 function App() {
@@ -7,6 +8,7 @@ function App() {
     <div className="App">
       <Header />
       <AllRoutes />
+      <Footer/>
     </div> 
   );
 }
