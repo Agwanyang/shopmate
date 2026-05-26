@@ -54,3 +54,12 @@
     transform: translateY(-2px);
     transition: all 0.2s ease;
   }
+  .productCard .remove{
+    background-color: #ac0d14;
+  }
+
+  productCard .remove:hover{
+    background-color: #5a0206;
+  }
+
+  
